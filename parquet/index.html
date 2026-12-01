@@ -80,6 +80,9 @@
   .pq-spec dt{color:var(--subtle);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;margin:0 0 6px}
   .pq-spec dd{margin:0;color:var(--ivory);font-size:13.5px}
   .pq-panel-actions{display:flex;flex-wrap:wrap;gap:10px}
+  .pq-share{display:flex;flex-direction:column;gap:6px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--soft-line)}
+  .pq-share span{color:var(--subtle);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase}
+  .pq-share code{color:var(--muted);font:11.5px/1.5 ui-monospace,monospace;word-break:break-all;user-select:all}
 
   .pq-hero .button.outline-light{border-color:#f3ede1a6}
   .pq-hero .button.outline-light:hover{border-color:var(--gold)}
@@ -826,6 +829,7 @@
           <a class="button outline-light" href="https://wa.me/8617802911999" target="_blank" rel="noreferrer">WhatsApp</a>
           <button class="button outline-light" id="pq-copy" type="button">Copy link</button>
         </div>
+        <p class="pq-share"><span>Share this reference</span><code id="pq-url"></code></p>
       </div>
     </div>
   </div>
@@ -889,7 +893,7 @@ let current = 0;
 function open(i) {
   const p = P[i];
   current = i;
-  if (location.hash !== "#" + p.id) history.replaceState(null, "", "#" + p.id);
+  if (location.hash !== "#" + p.id) history.replaceState(null, "", "/parquet/#" + p.id);
   lastFocus = document.activeElement;
   mFam.textContent = p.f + " · 异形拼花";
   mTitle.textContent = p.id;
@@ -911,6 +915,7 @@ function open(i) {
   mMain.src = url(p.img[0]);
   mMain.alt = p.id + " parquet in " + p.sp;
   mQuote.href = "/contact?ref=" + p.id;
+  document.getElementById("pq-url").textContent = location.origin + "/parquet/#" + p.id;
   [...mThumbs.children].forEach(b => b.addEventListener("click", () => {
     [...mThumbs.children].forEach(x => x.setAttribute("aria-pressed", String(x === b)));
     mMain.src = url(p.img[+b.dataset.k]);
@@ -921,7 +926,7 @@ function open(i) {
 }
 function close() {
   modal.dataset.open = "0";
-  history.replaceState(null, "", location.pathname + location.search);
+  history.replaceState(null, "", "/parquet/" + location.search);
   document.body.style.overflow = "";
   if (lastFocus) lastFocus.focus();
 }
@@ -941,12 +946,14 @@ function legacyCopy(text) {
   document.body.removeChild(ta);
   return ok;
 }
-copyBtn.addEventListener("click", async () => {
+copyBtn.addEventListener("click", () => {
   const url = location.origin + "/parquet/#" + P[current].id;
-  let ok = false;
-  try { await navigator.clipboard.writeText(url); ok = true; } catch (e) { ok = legacyCopy(url); }
-  copyBtn.textContent = ok ? "Copied" : url.replace("https://", "");
+  const ok = legacyCopy(url);
+  copyBtn.textContent = ok ? "Copied" : url.replace(/^https?:\/\//, "");
   setTimeout(() => { copyBtn.textContent = "Copy link"; }, ok ? 3000 : 6000);
+  if (!ok && navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).catch(() => {});
+  }
 });
 
 function applyFamily(f) {
