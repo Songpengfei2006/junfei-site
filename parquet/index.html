@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<base href="/" />
+<title>Parquet collection — junfei / JUST FOR YOU</title>
+<meta name="description" content="Thirteen artisan parquet references in oak, black walnut, teak and birch. Lotus, leaf and starburst geometries on 15 mm all-birch engineered cores with UV lacquer finishes." />
+<meta property="og:title" content="Parquet collection — junfei" />
+<meta property="og:description" content="Thirteen artisan parquet references. Lotus, leaf and starburst geometries on 15 mm all-birch cores." />
+<meta property="og:image" content="https://junfei-site.vercel.app/assets/images/parquet/qhy8933-a.jpg" />
+<link rel="canonical" href="https://junfei-site.vercel.app/parquet/" />
+<link rel="stylesheet" href="/assets/index-DWoIxa82.css" />
+<style>
+  .pq-hero{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,4vw,64px);align-items:stretch;padding:clamp(46px,6vw,84px) 0 clamp(40px,5vw,64px)}
+  .pq-hero h1{max-width:11ch;margin:14px 0 20px;font-size:clamp(46px,6.4vw,86px);line-height:.98;color:var(--ivory)}
+  .pq-hero-lead{max-width:52ch;color:#c6c0b2;font-size:16px;line-height:1.75;margin:0}
+  .pq-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .pq-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,28px);margin-top:42px;padding-top:26px;border-top:1px solid var(--line)}
+  .pq-stat b{display:block;font:500 clamp(24px,2.6vw,34px)/1 Palatino,Georgia,serif;color:var(--gold);letter-spacing:-.01em}
+  .pq-stat span{display:block;margin-top:8px;color:var(--subtle);font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+  .pq-mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:100%;min-height:440px}
+  .pq-mosaic figure{margin:0;overflow:hidden;border-radius:3px;background:var(--surface);position:relative;min-height:0}
+  .pq-mosaic img{width:100%;height:100%;object-fit:cover;display:block}
+  .pq-mosaic figure:nth-child(1){grid-row:1 / span 2}
+
+  .pq-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 34px;padding-bottom:22px;border-bottom:1px solid var(--soft-line)}
+  .pq-chip{appearance:none;background:transparent;border:1px solid var(--line);color:var(--muted);font:650 11px/1 -apple-system,sans-serif;letter-spacing:.06em;padding:11px 16px;border-radius:2px;cursor:pointer;transition:.18s ease}
+  .pq-chip:hover{color:var(--ivory);border-color:var(--gold)}
+  .pq-chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#1a1408}
+  .pq-chip i{font-style:normal;opacity:.6;margin-left:6px;font-size:9px}
+
+  .pq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,30px)}
+  .pq-card{background:var(--surface);border:1px solid var(--soft-line);border-radius:3px;overflow:hidden;text-align:left;padding:0;cursor:pointer;transition:border-color .2s ease,transform .2s ease;display:flex;flex-direction:column}
+  .pq-card:hover{border-color:#3c5155;transform:translateY(-2px)}
+  .pq-card-media{position:relative;aspect-ratio:3/3.75;overflow:hidden;background:#16201f}
+  .pq-card-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s ease,transform .6s ease}
+  .pq-card-media img.pq-alt{opacity:0}
+  .pq-card:hover .pq-card-media img.pq-main{opacity:0}
+  .pq-card:hover .pq-card-media img.pq-alt{opacity:1;transform:scale(1.03)}
+  .pq-card-tag{position:absolute;top:10px;left:10px;padding:5px 8px;background:#091012d9;color:var(--gold);font:600 9px/1 ui-monospace,monospace;letter-spacing:.1em;border-radius:2px}
+  .pq-card-body{padding:16px 17px 18px}
+  .pq-card-body strong{display:block;font:500 20px/1.2 Palatino,Georgia,serif;color:var(--ivory);letter-spacing:-.01em}
+  .pq-card-meta{display:flex;justify-content:space-between;gap:10px;margin-top:7px;color:var(--subtle);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase}
+  .pq-card-meta em{font-style:normal;color:var(--muted)}
+  .pq-card-spec{margin-top:14px;padding-top:12px;border-top:1px solid var(--soft-line);display:flex;flex-wrap:wrap;gap:6px}
+  .pq-card-spec span{font:600 9.5px/1 ui-monospace,monospace;color:var(--subtle);letter-spacing:.04em;border:1px solid var(--soft-line);padding:5px 7px;border-radius:2px}
+
+  .pq-craft{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,44px);margin-top:12px}
+  .pq-craft div{padding-top:20px;border-top:1px solid var(--line)}
+  .pq-craft b{display:block;font:500 12px/1 ui-monospace,monospace;color:var(--gold);letter-spacing:.12em}
+  .pq-craft h3{margin:12px 0 8px;font-size:22px}
+  .pq-craft p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.7}
+
+  .pq-cta{margin:clamp(60px,8vw,104px) 0 0;padding:clamp(34px,5vw,58px);border:1px solid var(--line);border-radius:3px;background:linear-gradient(135deg,#0f1a1c 0%,#132224 55%,#0d1618 100%);display:grid;grid-template-columns:1.3fr auto;gap:30px;align-items:center}
+  .pq-cta h2{margin:10px 0 12px;font-size:clamp(28px,3.4vw,46px);max-width:22ch}
+  .pq-cta p{margin:0;color:var(--muted);font-size:14px;line-height:1.7;max-width:56ch}
+  .pq-cta-actions{display:flex;flex-direction:column;gap:10px}
+
+  /* detail panel */
+  .pq-modal{position:fixed;inset:0;z-index:60;display:none;background:#050809e8;backdrop-filter:blur(6px);padding:clamp(12px,3vw,40px);overflow:auto}
+  .pq-modal[data-open="1"]{display:block}
+  .pq-panel{max-width:1120px;margin:0 auto;background:var(--deep);border:1px solid var(--line);border-radius:4px;overflow:hidden;position:relative}
+  .pq-panel-close{position:absolute;top:12px;right:12px;z-index:3;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#091012dd;color:var(--ivory);cursor:pointer;font-size:17px;line-height:1}
+  .pq-panel-close:hover{border-color:var(--gold);color:var(--gold)}
+  .pq-panel-grid{display:grid;grid-template-columns:1.15fr .85fr}
+  .pq-panel-media{background:#0a1214;padding:clamp(14px,2vw,24px)}
+  .pq-panel-main{aspect-ratio:3/3.6;overflow:hidden;border-radius:2px;background:var(--surface)}
+  .pq-panel-main img{width:100%;height:100%;object-fit:cover;display:block}
+  .pq-thumbs{display:flex;gap:10px;margin-top:12px}
+  .pq-thumbs button{padding:0;border:1px solid var(--line);background:none;border-radius:2px;overflow:hidden;width:74px;aspect-ratio:3/3.6;cursor:pointer;opacity:.62;transition:.18s}
+  .pq-thumbs button[aria-pressed="true"],.pq-thumbs button:hover{opacity:1;border-color:var(--gold)}
+  .pq-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+  .pq-panel-copy{padding:clamp(22px,3.2vw,42px)}
+  .pq-panel-copy h2{margin:10px 0 14px;font-size:clamp(30px,3.4vw,44px)}
+  .pq-panel-copy>p{margin:0 0 22px;color:var(--muted);font-size:13.5px;line-height:1.7}
+  .pq-spec{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:0 0 26px;border-top:1px solid var(--soft-line)}
+  .pq-spec div{padding:13px 0;border-bottom:1px solid var(--soft-line)}
+  .pq-spec div:nth-child(odd){padding-right:14px}
+  .pq-spec dt{color:var(--subtle);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;margin:0 0 6px}
+  .pq-spec dd{margin:0;color:var(--ivory);font-size:13.5px}
+  .pq-panel-actions{display:flex;flex-wrap:wrap;gap:10px}
+
+  .pq-hero .button.outline-light{border-color:#f3ede1a6}
+  .pq-hero .button.outline-light:hover{border-color:var(--gold)}
+  @media(max-width:960px){
+    .pq-hero{grid-template-columns:1fr;gap:32px}
+    .pq-mosaic{height:auto;min-height:0;aspect-ratio:1/1.02}
+    .pq-mosaic figure:nth-child(1){aspect-ratio:auto}
+    .pq-grid{grid-template-columns:repeat(2,1fr)}
+    .pq-craft{grid-template-columns:1fr;gap:22px}
+    .pq-cta{grid-template-columns:1fr}
+    .pq-panel-grid{grid-template-columns:1fr}
+  }
+  @media(max-width:600px){
+    .pq-grid{grid-template-columns:1fr}
+    .pq-spec{grid-template-columns:1fr}
+    .pq-spec div:nth-child(odd){padding-right:0}
+    .pq-hero-actions .button{flex:1;justify-content:center}
+    .pq-stats{grid-template-columns:repeat(2,1fr);gap:22px 20px}
+  }
+</style>
+</head>
+<body>
+<div class="site-shell">
+  <div class="utility-bar">
+    <div class="utility-inner">
+      <span>JUNFEI / JUST FOR YOU</span>
+      <span>Established 2007 · Xi’an, China</span>
+      <span class="utility-contact">
+        <a href="mailto:songpengfei923@gmail.com">songpengfei923@gmail.com</a> <i>·</i>
+        <a href="https://wa.me/8617802911999" target="_blank" rel="noreferrer">WhatsApp +86 178 0291 1999</a> <i>·</i>
+        <span>Xi’an, China</span>
+      </span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="/"><img src="/assets/images/company/junfei-logo-dark.jpg" alt="junfei / JUST FOR YOU" /><span>junfei</span></a>
+    <nav class="nav">
+      <a href="/">Home</a>
+      <a href="/products">Products</a>
+      <a href="/parquet/" style="color:var(--gold)">Parquet</a>
+      <a href="/about">About</a>
+      <a href="/factory">Factory &amp; Quality</a>
+      <a href="/oem">OEM / Service</a>
+      <a href="/downloads">Downloads</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-cta" href="/contact">Get a quote</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-wrap pq-hero">
+      <div>
+        <p class="eyebrow">Parquet · 异形拼花</p>
+        <h1>Patterns cut to measure.</h1>
+        <p class="pq-hero-lead">Thirteen artisan parquet references in oak, black walnut, teak and birch — lotus, leaf and starburst geometries assembled from engineered all-birch panels and finished in UV lacquer.</p>
+        <div class="pq-hero-actions">
+          <a class="button gold" href="#collection">View the collection</a>
+          <a class="button outline-light" href="/contact">Request a sample</a>
+        </div>
+        <div class="pq-stats">
+          <div class="pq-stat"><b>13</b><span>References</span></div>
+          <div class="pq-stat"><b>4</b><span>Pattern families</span></div>
+          <div class="pq-stat"><b>15 mm</b><span>All-birch core</span></div>
+          <div class="pq-stat"><b>AB</b><span>Face grade</span></div>
+        </div>
+      </div>
+      <div class="pq-mosaic">
+        <figure><img src="/assets/images/parquet/qhy8933-a.jpg" alt="Parquet reference QHY8933 in Myanmar teak" /></figure>
+        <figure><img src="/assets/images/parquet/qhy8996-a.jpg" alt="Parquet reference QHY8996 in oak" /></figure>
+        <figure><img src="/assets/images/parquet/qhy8968-b.jpg" alt="Parquet reference QHY8968 in black walnut" /></figure>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="collection" style="padding-bottom:clamp(40px,6vw,80px)">
+      <div class="section-intro">
+        <p class="eyebrow">The collection</p>
+        <h2>Four geometries, thirteen finishes</h2>
+        <p>Every reference is a modular pattern: leaf and lotus elements are cut to interlock, then pressed onto a 15 mm all-birch core with a 1.2 mm face veneer. Tap a reference for dimensions and specification.</p>
+      </div>
+
+      <div class="pq-filters" role="group" aria-label="Filter by pattern family">
+        <button class="pq-chip" data-family="all" aria-pressed="true">All <i>13</i></button>
+        <button class="pq-chip" data-family="lotus" aria-pressed="false">Lotus <i>4</i></button>
+        <button class="pq-chip" data-family="grand" aria-pressed="false">Grand Lotus <i>3</i></button>
+        <button class="pq-chip" data-family="large" aria-pressed="false">Large Leaf <i>2</i></button>
+        <button class="pq-chip" data-family="small" aria-pressed="false">Small Leaf <i>4</i></button>
+      </div>
+
+      <div class="pq-grid" id="pq-grid"></div>
+    </section>
+
+    <section class="section-wrap" style="padding-block:clamp(30px,5vw,56px)">
+      <div class="section-intro" style="margin-bottom:26px">
+        <p class="eyebrow">How it is made</p>
+        <h2>Three steps from log to module</h2>
+      </div>
+      <div class="pq-craft">
+        <div><b>01</b><h3>Veneer selection</h3><p>AB grade face veneers are sorted by grain, tone and figure before any pattern work begins, so one panel reads as one material.</p></div>
+        <div><b>02</b><h3>Pattern cutting</h3><p>Lotus, leaf and starburst elements are cut as interlocking modules with a consistent joint line, then dry-fitted before pressing.</p></div>
+        <div><b>03</b><h3>Core and finish</h3><p>A 15 mm all-birch engineered core carries the 1.2 mm face. UV lacquer seals the surface; layout is tongue-and-groove with a plain click fit.</p></div>
+      </div>
+    </section>
+
+    <section class="section-wrap">
+      <div class="pq-cta">
+        <div>
+          <p class="eyebrow">Samples &amp; pricing</p>
+          <h2>Send us the room, we send the pattern.</h2>
+          <p>Tell us the reference, quantity and destination port. Sample boards and current FOB pricing are quoted per reference and species.</p>
+        </div>
+        <div class="pq-cta-actions">
+          <a class="button gold" href="/contact">Request a quote</a>
+          <a class="button outline-light" href="https://wa.me/8617802911999" target="_blank" rel="noreferrer">WhatsApp us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-grid">
+      <div class="footer-brand-block">
+        <img src="/assets/images/company/junfei-logo-gold.jpg" alt="junfei / JUST FOR YOU" />
+        <h3>junfei</h3>
+        <p>Flooring and wooden doors, made in Xi’an for international sourcing teams.</p>
+        <span>Established 2007 · Xi’an, China</span>
+      </div>
+      <div>
+        <p class="footer-heading">Products</p>
+        <a href="/products">All products</a>
+        <a href="/products?category=doors">Products · Door collections</a>
+        <a href="/parquet/">Parquet collection</a>
+        <a href="/oem">OEM / Service</a>
+        <a href="/downloads">Downloads</a>
+      </div>
+      <div>
+        <p class="footer-heading">Company</p>
+        <a href="/about">About</a>
+        <a href="/factory">Factory &amp; Quality</a>
+        <a href="/faq">FAQ</a>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-heading">Contact</p>
+        <a href="mailto:songpengfei923@gmail.com">songpengfei923@gmail.com</a>
+        <a href="https://wa.me/8617802911999" target="_blank" rel="noreferrer">WhatsApp +86 178 0291 1999</a>
+        <a href="tel:+8617802911999">+86 178 0291 1999</a>
+        <span>Xi’an, China</span>
+        <a class="button gold small" href="/contact">Get a quote</a>
+      </div>
+    </div>
+    <div class="footer-bottom section-wrap">
+      <span>© 2026 junfei / JUST FOR YOU</span>
+      <span>Flooring · Wooden doors · Xi’an, China</span>
+    </div>
+  </footer>
+</div>
+
+<div class="pq-modal" id="pq-modal" role="dialog" aria-modal="true" aria-label="Parquet reference detail">
+  <div class="pq-panel">
+    <button class="pq-panel-close" id="pq-close" aria-label="Close">✕</button>
+    <div class="pq-panel-grid">
+      <div class="pq-panel-media">
+        <div class="pq-panel-main"><img id="pq-main" src="" alt="" /></div>
+        <div class="pq-thumbs" id="pq-thumbs"></div>
+      </div>
+      <div class="pq-panel-copy">
+        <p class="eyebrow" id="pq-family"></p>
+        <h2 id="pq-title"></h2>
+        <p id="pq-desc"></p>
+        <dl class="pq-spec" id="pq-spec"></dl>
+        <div class="pq-panel-actions">
+          <a class="button gold" id="pq-quote" href="/contact">Request this pattern</a>
+          <a class="button outline-light" href="https://wa.me/8617802911999" target="_blank" rel="noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const P = [
+  {id:"QHY8966",family:"lotus",f:"Lotus",sp:"Oak",fin:"UV lacquer · smooth",size:"600 × 600 × 15 mm",cov:"0.2619 m² / pc",img:["qhy8966-a","qhy8966-b"]},
+  {id:"QHY8967",family:"lotus",f:"Lotus",sp:"Teak",fin:"UV lacquer · smooth",size:"600 × 600 × 15 mm",cov:"0.2619 m² / pc",img:["qhy8967-a","qhy8967-b"]},
+  {id:"QHY8968",family:"lotus",f:"Lotus",sp:"Black walnut",fin:"UV lacquer · smooth",size:"600 × 600 × 15 mm",cov:"0.2619 m² / pc",img:["qhy8968-a","qhy8968-b"]},
+  {id:"QHY8970",family:"lotus",f:"Lotus",sp:"Birch",fin:"UV lacquer · smooth",size:"600 × 600 × 15 mm",cov:"0.23383 m² / pc",img:["qhy8970-a","qhy8970-b"]},
+  {id:"QHY8931",family:"grand",f:"Grand Lotus",sp:"Black walnut",fin:"UV lacquer · smooth",size:"600 × 600 × 15 mm",cov:"0.23383 m² / pc",img:["qhy8931-a","qhy8931-b"]},
+  {id:"QHY8935",family:"grand",f:"Grand Lotus",sp:"Oak",fin:"UV lacquer · brushed",size:"600 × 600 × 15 mm",cov:"0.23383 m² / pc",img:["qhy8935-a","qhy8935-b"]},
+  {id:"QHY8933",family:"grand",f:"Grand Lotus",sp:"Myanmar teak",fin:"UV lacquer · smooth",size:"600 × 600 × 15 mm",cov:"0.23383 m² / pc",img:["qhy8933-a","qhy8933-b"]},
+  {id:"QHY8911",family:"large",f:"Large Leaf",sp:"Black walnut",fin:"UV lacquer · brushed",size:"600 × 195 × 15 mm",cov:"0.08864 m² / pc",img:["qhy8911-a","qhy8911-b"]},
+  {id:"QHY8915",family:"large",f:"Large Leaf",sp:"Oak",fin:"UV lacquer · brushed",size:"600 × 195 × 15 mm",cov:"0.08864 m² / pc",img:["qhy8915-a","qhy8915-b"]},
+  {id:"QHY8991",family:"small",f:"Small Leaf",sp:"Black walnut",fin:"UV lacquer · brushed",size:"473 × 300 × 15 mm",cov:"0.086 m² / pc",img:["qhy8991-a","qhy8991-b"]},
+  {id:"QHY8992",family:"small",f:"Small Leaf",sp:"Black walnut",fin:"UV lacquer · brushed",size:"473 × 300 × 15 mm",cov:"0.086 m² / pc",img:["qhy8992-a","qhy8992-b"]},
+  {id:"QHY8995",family:"small",f:"Small Leaf",sp:"Oak",fin:"UV lacquer · brushed",size:"473 × 300 × 15 mm",cov:"0.086 m² / pc",img:["qhy8995-a","qhy8995-b"]},
+  {id:"QHY8996",family:"small",f:"Small Leaf",sp:"Oak",fin:"UV lacquer · brushed",size:"473 × 300 × 15 mm",cov:"0.086 m² / pc",img:["qhy8996-a","qhy8996-b"]}
+];
+const url = i => "/assets/images/parquet/" + i + ".jpg";
+const grid = document.getElementById("pq-grid");
+
+grid.innerHTML = P.map((p, n) => `
+  <button class="pq-card" data-i="${n}" data-family="${p.family}" aria-label="Open ${p.id} specification">
+    <div class="pq-card-media">
+      <img class="pq-main" src="${url(p.img[0])}" alt="${p.id} parquet in ${p.sp}" loading="${n < 3 ? "eager" : "lazy"}" />
+      <img class="pq-alt" src="${url(p.img[1])}" alt="${p.id} parquet detail" loading="lazy" />
+      <span class="pq-card-tag">${p.id}</span>
+    </div>
+    <div class="pq-card-body">
+      <strong>${p.f}</strong>
+      <div class="pq-card-meta"><em>${p.sp}</em><span>${p.size.split(" × 15")[0]} mm</span></div>
+      <div class="pq-card-spec">
+        <span>AB grade</span><span>All-birch core</span><span>15 mm</span>
+      </div>
+    </div>
+  </button>`).join("");
+
+const chips = [...document.querySelectorAll(".pq-chip")];
+chips.forEach(c => c.addEventListener("click", () => {
+  chips.forEach(x => x.setAttribute("aria-pressed", String(x === c)));
+  const f = c.dataset.family;
+  [...grid.children].forEach(card => {
+    card.style.display = (f === "all" || card.dataset.family === f) ? "" : "none";
+  });
+}));
+
+const modal = document.getElementById("pq-modal");
+const mMain = document.getElementById("pq-main");
+const mThumbs = document.getElementById("pq-thumbs");
+const mFam = document.getElementById("pq-family");
+const mTitle = document.getElementById("pq-title");
+const mDesc = document.getElementById("pq-desc");
+const mSpec = document.getElementById("pq-spec");
+const mQuote = document.getElementById("pq-quote");
+let lastFocus = null;
+
+function open(i) {
+  const p = P[i];
+  lastFocus = document.activeElement;
+  mFam.textContent = p.f + " · 异形拼花";
+  mTitle.textContent = p.id;
+  mDesc.textContent = "A modular " + p.f.toLowerCase() + " pattern in " + p.sp.toLowerCase() + ", cut as interlocking elements and pressed onto an all-birch engineered core. Supplied in " + p.size + " modules.";
+  mSpec.innerHTML = [
+    ["Reference", p.id],
+    ["Pattern", p.f],
+    ["Species", p.sp],
+    ["Grade", "AB"],
+    ["Core", "All-birch plywood"],
+    ["Face", "1.2 mm"],
+    ["Format", p.size],
+    ["Coverage", p.cov],
+    ["Finish", p.fin],
+    ["Edge", "Tongue & groove"]
+  ].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
+  mThumbs.innerHTML = p.img.map((n, k) =>
+    `<button data-k="${k}" aria-pressed="${k === 0}"><img src="${url(n)}" alt="${p.id} view ${k + 1}" /></button>`).join("");
+  mMain.src = url(p.img[0]);
+  mMain.alt = p.id + " parquet in " + p.sp;
+  mQuote.href = "/contact?ref=" + p.id;
+  [...mThumbs.children].forEach(b => b.addEventListener("click", () => {
+    [...mThumbs.children].forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    mMain.src = url(p.img[+b.dataset.k]);
+  }));
+  modal.dataset.open = "1";
+  document.body.style.overflow = "hidden";
+  document.getElementById("pq-close").focus();
+}
+function close() {
+  modal.dataset.open = "0";
+  document.body.style.overflow = "";
+  if (lastFocus) lastFocus.focus();
+}
+grid.addEventListener("click", e => {
+  const card = e.target.closest(".pq-card");
+  if (card) open(+card.dataset.i);
+});
+document.getElementById("pq-close").addEventListener("click", close);
+modal.addEventListener("click", e => { if (e.target === modal) close(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && modal.dataset.open === "1") close(); });
+</script>
+</body>
+</html>
