@@ -946,7 +946,7 @@ copyBtn.addEventListener("click", async () => {
   let ok = false;
   try { await navigator.clipboard.writeText(url); ok = true; } catch (e) { ok = legacyCopy(url); }
   copyBtn.textContent = ok ? "Copied" : url.replace("https://", "");
-  setTimeout(() => { copyBtn.textContent = "Copy link"; }, ok ? 1800 : 6000);
+  setTimeout(() => { copyBtn.textContent = "Copy link"; }, ok ? 3000 : 6000);
 });
 
 function applyFamily(f) {
