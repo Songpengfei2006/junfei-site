@@ -111,7 +111,7 @@ a.filter-link{display:inline-flex;align-items:center;justify-content:center;text
 
 .lightbox{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:34px;
   background:#040a0af2;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);cursor:zoom-out;animation:lbIn .18s ease}
-.lightbox img{max-width:94vw;max-height:82vh;width:auto;height:auto;object-fit:contain;cursor:default;
+.lightbox img{max-width:94vw;max-height:88vh;width:auto;height:auto;object-fit:contain;cursor:default;
   box-shadow:0 26px 70px #000000a6;border:1px solid #ffffff14}
 .lightbox-close{position:absolute;top:16px;right:18px;width:42px;height:42px;border-radius:50%;
   border:1px solid #ffffff33;background:#0b1414d9;color:var(--ivory);font-size:15px;cursor:pointer;
